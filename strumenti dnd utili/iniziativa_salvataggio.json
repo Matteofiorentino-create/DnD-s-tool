@@ -1,0 +1,24 @@
+{
+  "nomi": [
+    "alin",
+    "Lorenzo",
+    "alessandro"
+  ],
+  "modificatori": [
+    3,
+    3,
+    3
+  ],
+  "selezionati": [
+    true,
+    true,
+    true
+  ],
+  "numero_mostri": 1,
+  "mostri": [
+    {
+      "nome": "Avvoltoio",
+      "mod": 0
+    }
+  ]
+}

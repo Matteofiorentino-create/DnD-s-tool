@@ -1,0 +1,177 @@
+{
+  "mappa_w": 9,
+  "mappa_h": 6,
+  "cell_px": 74,
+  "round_num": 1,
+  "turno_idx": 0,
+  "bg_path": "C:/Users/matte/Pictures/Screenshots/Screenshot 2026-05-04 143140.png",
+  "fase": "setup",
+  "mostra_griglia": false,
+  "mostra_misure": false,
+  "offset_x": 70,
+  "offset_y": 198,
+  "terreni_difficili": [
+    [
+      13,
+      8
+    ],
+    [
+      12,
+      4
+    ],
+    [
+      13,
+      4
+    ],
+    [
+      12,
+      7
+    ],
+    [
+      13,
+      7
+    ],
+    [
+      12,
+      10
+    ],
+    [
+      13,
+      11
+    ],
+    [
+      13,
+      10
+    ],
+    [
+      12,
+      9
+    ],
+    [
+      13,
+      9
+    ],
+    [
+      12,
+      6
+    ],
+    [
+      13,
+      6
+    ],
+    [
+      12,
+      5
+    ],
+    [
+      12,
+      11
+    ],
+    [
+      13,
+      5
+    ],
+    [
+      12,
+      8
+    ]
+  ],
+  "tokens": [
+    {
+      "id": 6,
+      "nome": "alin",
+      "velocita": 10.5,
+      "tipo": "giocatore",
+      "velocita_volo": 0.0,
+      "velocita_scavo": 0.0,
+      "modalita_movimento": "terra",
+      "img_path": "C:/Users/matte/Pictures/med.png",
+      "colore": "#ffff00",
+      "grid_x": 3,
+      "grid_y": 4,
+      "iniziativa": 12,
+      "size": 1,
+      "metri_usati": 0.0
+    },
+    {
+      "id": 7,
+      "nome": "Alessandro",
+      "velocita": 9.0,
+      "tipo": "giocatore",
+      "velocita_volo": 0.0,
+      "velocita_scavo": 0.0,
+      "modalita_movimento": "terra",
+      "img_path": "C:/Users/matte/Pictures/art-dragonborn-earth-genasi-monk-v0-hc7topfy3bp01.jpeg",
+      "colore": "#3498db",
+      "grid_x": 2,
+      "grid_y": 4,
+      "iniziativa": 23,
+      "size": 1,
+      "metri_usati": 0.0
+    },
+    {
+      "id": 8,
+      "nome": "Lorenzo",
+      "velocita": 10.5,
+      "tipo": "giocatore",
+      "velocita_volo": 0.0,
+      "velocita_scavo": 0.0,
+      "modalita_movimento": "terra",
+      "img_path": "C:/Users/matte/Pictures/b3a07085c69f5b52339699e57e59e42d.jpg",
+      "colore": "#3498db",
+      "grid_x": 4,
+      "grid_y": 4,
+      "iniziativa": 10,
+      "size": 1,
+      "metri_usati": 0.0
+    },
+    {
+      "id": 38,
+      "nome": "melma grigia 1",
+      "velocita": 3.0,
+      "tipo": "mostro",
+      "velocita_volo": 0.0,
+      "velocita_scavo": 0.0,
+      "modalita_movimento": "terra",
+      "img_path": "C:/Users/matte/Desktop/campagna dnd/strumenti dnd utili/back ground/download.jpg",
+      "colore": "#3498db",
+      "grid_x": 1,
+      "grid_y": 2,
+      "iniziativa": 0,
+      "size": 1,
+      "metri_usati": 0.0
+    },
+    {
+      "id": 39,
+      "nome": "melma 2",
+      "velocita": 3.0,
+      "tipo": "mostro",
+      "velocita_volo": 0.0,
+      "velocita_scavo": 0.0,
+      "modalita_movimento": "terra",
+      "img_path": "C:/Users/matte/Desktop/campagna dnd/strumenti dnd utili/back ground/download.jpg",
+      "colore": "#000000",
+      "grid_x": 5,
+      "grid_y": 1,
+      "iniziativa": 0,
+      "size": 1,
+      "metri_usati": 0.0
+    },
+    {
+      "id": 40,
+      "nome": "melma 3",
+      "velocita": 3.0,
+      "tipo": "mostro",
+      "velocita_volo": 0.0,
+      "velocita_scavo": 0.0,
+      "modalita_movimento": "terra",
+      "img_path": "C:/Users/matte/Desktop/campagna dnd/strumenti dnd utili/back ground/download.jpg",
+      "colore": "#c0c0c0",
+      "grid_x": 3,
+      "grid_y": 0,
+      "iniziativa": 0,
+      "size": 1,
+      "metri_usati": 0.0
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "nome_setup": "stanza 8 torre",
+  "mappa_w": 9,
+  "mappa_h": 5,
+  "cell_px": 56,
+  "bg_path": "C:/Users/matte/Pictures/Screenshots/Screenshot 2026-04-28 005213.png",
+  "mostra_griglia": true,
+  "mostra_misure": true,
+  "offset_x": 141,
+  "offset_y": 26,
+  "terreni_difficili": [],
+  "tokens": [
+    {
+      "id": 6,
+      "nome": "alin",
+      "velocita": 21.0,
+      "tipo": "giocatore",
+      "img_path": "C:/Users/matte/Pictures/med.png",
+      "colore": "#ffff00",
+      "grid_x": 7,
+      "grid_y": 3,
+      "iniziativa": 14,
+      "size": 1,
+      "metri_usati": 0.0
+    },
+    {
+      "id": 7,
+      "nome": "Alessandro",
+      "velocita": 18.0,
+      "tipo": "giocatore",
+      "img_path": "C:/Users/matte/Pictures/art-dragonborn-earth-genasi-monk-v0-hc7topfy3bp01.jpeg",
+      "colore": "#3498db",
+      "grid_x": 7,
+      "grid_y": 2,
+      "iniziativa": 17,
+      "size": 1,
+      "metri_usati": 0.0
+    },
+    {
+      "id": 8,
+      "nome": "Lorenzo",
+      "velocita": 21.0,
+      "tipo": "giocatore",
+      "img_path": "C:/Users/matte/Pictures/b3a07085c69f5b52339699e57e59e42d.jpg",
+      "colore": "#3498db",
+      "grid_x": 8,
+      "grid_y": 2,
+      "iniziativa": 19,
+      "size": 1,
+      "metri_usati": 0.0
+    }
+  ]
+}

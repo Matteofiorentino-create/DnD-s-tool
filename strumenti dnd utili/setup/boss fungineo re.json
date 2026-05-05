@@ -1,0 +1,207 @@
+{
+  "nome_setup": "boss fungineo re",
+  "mappa_w": 20,
+  "mappa_h": 24,
+  "cell_px": 34,
+  "bg_path": "C:/Users/matte/Desktop/campagna dnd/idee sparse per avventure/Gemini_Generated_Image_9rq1dl9rq1dl9rq1.png",
+  "mostra_griglia": false,
+  "mostra_misure": false,
+  "offset_x": 10,
+  "offset_y": -180,
+  "terreni_difficili": [
+    [
+      12,
+      10
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      9,
+      14
+    ],
+    [
+      9,
+      11
+    ],
+    [
+      11,
+      14
+    ],
+    [
+      10,
+      12
+    ],
+    [
+      13,
+      11
+    ],
+    [
+      11,
+      11
+    ],
+    [
+      13,
+      14
+    ],
+    [
+      12,
+      12
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      9,
+      13
+    ],
+    [
+      11,
+      10
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      11,
+      13
+    ],
+    [
+      13,
+      10
+    ],
+    [
+      13,
+      13
+    ],
+    [
+      12,
+      11
+    ],
+    [
+      12,
+      14
+    ],
+    [
+      9,
+      12
+    ],
+    [
+      10,
+      13
+    ],
+    [
+      10,
+      10
+    ],
+    [
+      13,
+      12
+    ]
+  ],
+  "tokens": [
+    {
+      "id": 6,
+      "nome": "alin",
+      "velocita": 10.5,
+      "tipo": "giocatore",
+      "velocita_volo": 0.0,
+      "velocita_scavo": 0.0,
+      "modalita_movimento": "terra",
+      "img_path": "C:/Users/matte/Pictures/med.png",
+      "colore": "#ffff00",
+      "grid_x": 10,
+      "grid_y": 19,
+      "iniziativa": 12,
+      "size": 1,
+      "metri_usati": 0.0
+    },
+    {
+      "id": 7,
+      "nome": "Alessandro",
+      "velocita": 9.0,
+      "tipo": "giocatore",
+      "velocita_volo": 0.0,
+      "velocita_scavo": 0.0,
+      "modalita_movimento": "terra",
+      "img_path": "C:/Users/matte/Pictures/art-dragonborn-earth-genasi-monk-v0-hc7topfy3bp01.jpeg",
+      "colore": "#3498db",
+      "grid_x": 9,
+      "grid_y": 17,
+      "iniziativa": 23,
+      "size": 1,
+      "metri_usati": 0.0
+    },
+    {
+      "id": 8,
+      "nome": "Lorenzo",
+      "velocita": 10.5,
+      "tipo": "giocatore",
+      "velocita_volo": 0.0,
+      "velocita_scavo": 0.0,
+      "modalita_movimento": "terra",
+      "img_path": "C:/Users/matte/Pictures/b3a07085c69f5b52339699e57e59e42d.jpg",
+      "colore": "#3498db",
+      "grid_x": 12,
+      "grid_y": 18,
+      "iniziativa": 10,
+      "size": 1,
+      "metri_usati": 0.0
+    },
+    {
+      "id": 24,
+      "nome": "re fungineo",
+      "velocita": 6.0,
+      "tipo": "mostro",
+      "velocita_volo": 0.0,
+      "velocita_scavo": 0.0,
+      "modalita_movimento": "terra",
+      "img_path": "C:/Users/matte/Pictures/token boss.png",
+      "colore": "#3498db",
+      "grid_x": 11,
+      "grid_y": 12,
+      "iniziativa": -1,
+      "size": 1,
+      "metri_usati": 0.0
+    },
+    {
+      "id": 29,
+      "nome": "servitore 1",
+      "velocita": 0.0,
+      "tipo": "mostro",
+      "velocita_volo": 6.0,
+      "velocita_scavo": 0.0,
+      "modalita_movimento": "volo",
+      "img_path": "C:/Users/matte/Pictures/928f10a5176455f429c2b95d9a5d35d4.jpg.6fff6efa27152d9e63752a03b4390c75.jpg",
+      "colore": "#3498db",
+      "grid_x": 9,
+      "grid_y": 13,
+      "iniziativa": 0,
+      "size": 1,
+      "metri_usati": 0.0
+    },
+    {
+      "id": 30,
+      "nome": "servitore 2",
+      "velocita": 0.0,
+      "tipo": "mostro",
+      "velocita_volo": 6.0,
+      "velocita_scavo": 0.0,
+      "modalita_movimento": "terra",
+      "img_path": "C:/Users/matte/Pictures/928f10a5176455f429c2b95d9a5d35d4.jpg.6fff6efa27152d9e63752a03b4390c75.jpg",
+      "colore": "#3498db",
+      "grid_x": 13,
+      "grid_y": 13,
+      "iniziativa": 0,
+      "size": 1,
+      "metri_usati": 0.0
+    }
+  ]
+}

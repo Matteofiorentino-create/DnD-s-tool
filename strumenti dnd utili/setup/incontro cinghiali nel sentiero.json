@@ -1,0 +1,191 @@
+{
+  "nome_setup": "incontro cinghiali nel sentiero",
+  "mappa_w": 26,
+  "mappa_h": 16,
+  "cell_px": 46,
+  "bg_path": "C:/Users/matte/Desktop/campagna dnd/strumenti dnd utili/back ground/forest-trail-52x29-v0-x77qx02thr0e1.webp",
+  "mostra_griglia": false,
+  "mostra_misure": false,
+  "offset_x": -74,
+  "offset_y": 19,
+  "terreni_difficili": [
+    [
+      13,
+      8
+    ],
+    [
+      12,
+      4
+    ],
+    [
+      13,
+      4
+    ],
+    [
+      12,
+      7
+    ],
+    [
+      13,
+      7
+    ],
+    [
+      12,
+      10
+    ],
+    [
+      12,
+      8
+    ],
+    [
+      13,
+      10
+    ],
+    [
+      12,
+      9
+    ],
+    [
+      13,
+      9
+    ],
+    [
+      12,
+      6
+    ],
+    [
+      13,
+      6
+    ],
+    [
+      12,
+      5
+    ],
+    [
+      12,
+      11
+    ],
+    [
+      13,
+      5
+    ],
+    [
+      13,
+      11
+    ]
+  ],
+  "tokens": [
+    {
+      "id": 6,
+      "nome": "alin",
+      "velocita": 10.5,
+      "tipo": "giocatore",
+      "velocita_volo": 0.0,
+      "velocita_scavo": 0.0,
+      "modalita_movimento": "terra",
+      "img_path": "C:/Users/matte/Pictures/med.png",
+      "colore": "#ffff00",
+      "grid_x": 9,
+      "grid_y": 7,
+      "iniziativa": 12,
+      "size": 1,
+      "metri_usati": 0.0
+    },
+    {
+      "id": 7,
+      "nome": "Alessandro",
+      "velocita": 9.0,
+      "tipo": "giocatore",
+      "velocita_volo": 0.0,
+      "velocita_scavo": 0.0,
+      "modalita_movimento": "terra",
+      "img_path": "C:/Users/matte/Pictures/art-dragonborn-earth-genasi-monk-v0-hc7topfy3bp01.jpeg",
+      "colore": "#3498db",
+      "grid_x": 10,
+      "grid_y": 6,
+      "iniziativa": 23,
+      "size": 1,
+      "metri_usati": 0.0
+    },
+    {
+      "id": 8,
+      "nome": "Lorenzo",
+      "velocita": 10.5,
+      "tipo": "giocatore",
+      "velocita_volo": 0.0,
+      "velocita_scavo": 0.0,
+      "modalita_movimento": "terra",
+      "img_path": "C:/Users/matte/Pictures/b3a07085c69f5b52339699e57e59e42d.jpg",
+      "colore": "#3498db",
+      "grid_x": 10,
+      "grid_y": 8,
+      "iniziativa": 10,
+      "size": 1,
+      "metri_usati": 0.0
+    },
+    {
+      "id": 21,
+      "nome": "cinghiale infetto2",
+      "velocita": 12.0,
+      "tipo": "mostro",
+      "velocita_volo": 0.0,
+      "velocita_scavo": 0.0,
+      "modalita_movimento": "terra",
+      "img_path": "C:/Users/matte/Pictures/cinghiale-gigante.webp",
+      "colore": "#ff8000",
+      "grid_x": 14,
+      "grid_y": 7,
+      "iniziativa": 12,
+      "size": 1,
+      "metri_usati": 0.0
+    },
+    {
+      "id": 22,
+      "nome": "cinghiale infetto3",
+      "velocita": 12.0,
+      "tipo": "mostro",
+      "velocita_volo": 0.0,
+      "velocita_scavo": 0.0,
+      "modalita_movimento": "terra",
+      "img_path": "C:/Users/matte/Pictures/cinghiale-gigante.webp",
+      "colore": "#3498db",
+      "grid_x": 16,
+      "grid_y": 8,
+      "iniziativa": 12,
+      "size": 1,
+      "metri_usati": 0.0
+    },
+    {
+      "id": 23,
+      "nome": "cinghiale infetto1",
+      "velocita": 12.0,
+      "tipo": "mostro",
+      "velocita_volo": 0.0,
+      "velocita_scavo": 0.0,
+      "modalita_movimento": "terra",
+      "img_path": "C:/Users/matte/Pictures/cinghiale-gigante.webp",
+      "colore": "#3498db",
+      "grid_x": 16,
+      "grid_y": 6,
+      "iniziativa": 12,
+      "size": 1,
+      "metri_usati": 0.0
+    },
+    {
+      "id": 37,
+      "nome": "cinghiale infetto4",
+      "velocita": 12.0,
+      "tipo": "mostro",
+      "velocita_volo": 0.0,
+      "velocita_scavo": 0.0,
+      "modalita_movimento": "terra",
+      "img_path": "C:/Users/matte/Pictures/cinghiale-gigante.webp",
+      "colore": "#3498db",
+      "grid_x": 14,
+      "grid_y": 9,
+      "iniziativa": 0,
+      "size": 1,
+      "metri_usati": 0.0
+    }
+  ]
+}

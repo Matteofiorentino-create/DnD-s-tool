@@ -1,0 +1,315 @@
+{
+  "nome_setup": "avvoltoio foresta funginea",
+  "mappa_w": 17,
+  "mappa_h": 25,
+  "cell_px": 38,
+  "bg_path": "C:/Users/matte/Desktop/campagna dnd/strumenti dnd utili/back ground/Gemini_Generated_Image_5ng1jr5ng1jr5ng1.png",
+  "mostra_griglia": false,
+  "mostra_misure": false,
+  "offset_x": 85,
+  "offset_y": -176,
+  "terreni_difficili": [
+    [
+      6,
+      12
+    ],
+    [
+      1,
+      16
+    ],
+    [
+      4,
+      12
+    ],
+    [
+      12,
+      19
+    ],
+    [
+      3,
+      16
+    ],
+    [
+      14,
+      13
+    ],
+    [
+      3,
+      13
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      16,
+      14
+    ],
+    [
+      2,
+      11
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      2,
+      8
+    ],
+    [
+      2,
+      17
+    ],
+    [
+      13,
+      17
+    ],
+    [
+      1,
+      15
+    ],
+    [
+      16,
+      13
+    ],
+    [
+      13,
+      20
+    ],
+    [
+      4,
+      14
+    ],
+    [
+      12,
+      21
+    ],
+    [
+      3,
+      18
+    ],
+    [
+      14,
+      12
+    ],
+    [
+      4,
+      17
+    ],
+    [
+      3,
+      15
+    ],
+    [
+      5,
+      12
+    ],
+    [
+      3,
+      12
+    ],
+    [
+      5,
+      15
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      2,
+      16
+    ],
+    [
+      13,
+      16
+    ],
+    [
+      11,
+      22
+    ],
+    [
+      2,
+      19
+    ],
+    [
+      2,
+      13
+    ],
+    [
+      15,
+      16
+    ],
+    [
+      6,
+      13
+    ],
+    [
+      16,
+      12
+    ],
+    [
+      13,
+      15
+    ],
+    [
+      15,
+      19
+    ],
+    [
+      3,
+      11
+    ],
+    [
+      4,
+      10
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      4,
+      16
+    ],
+    [
+      14,
+      14
+    ],
+    [
+      5,
+      11
+    ],
+    [
+      4,
+      13
+    ],
+    [
+      5,
+      14
+    ],
+    [
+      14,
+      20
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      2,
+      12
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      13,
+      18
+    ],
+    [
+      2,
+      18
+    ],
+    [
+      10,
+      22
+    ],
+    [
+      13,
+      21
+    ],
+    [
+      15,
+      18
+    ],
+    [
+      15,
+      15
+    ]
+  ],
+  "tokens": [
+    {
+      "id": 6,
+      "nome": "alin",
+      "velocita": 10.5,
+      "tipo": "giocatore",
+      "velocita_volo": 0.0,
+      "velocita_scavo": 0.0,
+      "modalita_movimento": "terra",
+      "img_path": "C:/Users/matte/Pictures/med.png",
+      "colore": "#ffff00",
+      "grid_x": 7,
+      "grid_y": 22,
+      "iniziativa": 7,
+      "size": 1,
+      "metri_usati": 0.0
+    },
+    {
+      "id": 8,
+      "nome": "Lorenzo",
+      "velocita": 10.5,
+      "tipo": "giocatore",
+      "velocita_volo": 0.0,
+      "velocita_scavo": 0.0,
+      "modalita_movimento": "terra",
+      "img_path": "C:/Users/matte/Pictures/b3a07085c69f5b52339699e57e59e42d.jpg",
+      "colore": "#3498db",
+      "grid_x": 6,
+      "grid_y": 23,
+      "iniziativa": 12,
+      "size": 1,
+      "metri_usati": 0.0
+    },
+    {
+      "id": 23,
+      "nome": "alessandro",
+      "velocita": 10.5,
+      "tipo": "giocatore",
+      "velocita_volo": 0.0,
+      "velocita_scavo": 0.0,
+      "modalita_movimento": "terra",
+      "img_path": "C:/Users/matte/Pictures/art-dragonborn-earth-genasi-monk-v0-hc7topfy3bp01.jpeg",
+      "colore": "#3498db",
+      "grid_x": 6,
+      "grid_y": 21,
+      "iniziativa": 10,
+      "size": 1,
+      "metri_usati": 0.0
+    },
+    {
+      "id": 24,
+      "nome": "Avvoltoio",
+      "velocita": 3.0,
+      "tipo": "mostro",
+      "velocita_volo": 18.0,
+      "velocita_scavo": 0.0,
+      "modalita_movimento": "volo",
+      "img_path": "C:/Users/matte/Pictures/avvoltoio-gigante.jpg.webp",
+      "colore": "#3498db",
+      "grid_x": 14,
+      "grid_y": 11,
+      "iniziativa": 18,
+      "size": 2,
+      "metri_usati": 0.0
+    }
+  ]
+}
